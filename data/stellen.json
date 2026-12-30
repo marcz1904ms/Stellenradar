@@ -53,6 +53,10 @@
    "zuerst_gesehen": "2026-12-28",
    "titel": "SACHBEARBEITER FÜR DIE FINANZBUCHHALTUNG (M/W/D)"
   },
+  "ba:10001-1004141400-S": {
+   "zuerst_gesehen": "2026-12-10",
+   "titel": "Kanzleimanager (m/w/d)"
+  },
   "ba:10000-1209164736-S": {
    "zuerst_gesehen": "2026-12-29",
    "titel": "Fachkraft in der Arbeitsvermittlung des Jobcenters Kreis Unna"
@@ -60,10 +64,6 @@
   "ba:10000-1209152639-S": {
    "zuerst_gesehen": "2026-12-28",
    "titel": "Bauingenieur*in als Sachgebietsleitung (w/m/d)"
-  },
-  "ba:10001-1004141400-S": {
-   "zuerst_gesehen": "2026-12-10",
-   "titel": "Kanzleimanager (m/w/d)"
   },
   "ba:10000-1209133331-S": {
    "zuerst_gesehen": "2026-12-23",
@@ -117,13 +117,13 @@
    "zuerst_gesehen": "2026-12-18",
    "titel": "HR Generalist (w/m/d) bis 50.000 € pro Jahr"
   },
-  "ba:12608-1478364-28452-1-S": {
-   "zuerst_gesehen": "2026-12-23",
-   "titel": "Experte Learning & Development (m/w/d)"
-  },
   "ba:10000-1208431229-S": {
    "zuerst_gesehen": "2026-10-27",
    "titel": "PFLEGEFACHASSISTENT*IN / PFLEGEHILFSKRAFT (M/W/D) für die Sozialstation Lüdinghausen"
+  },
+  "ba:12608-1478364-28452-1-S": {
+   "zuerst_gesehen": "2026-12-23",
+   "titel": "Experte Learning & Development (m/w/d)"
   },
   "ba:18302-463-1807264-0-S": {
    "zuerst_gesehen": "2026-12-10",
@@ -149,21 +149,21 @@
    "zuerst_gesehen": "2026-12-19",
    "titel": "Köchin/Koch (m/w/d)"
   },
-  "ba:10000-1209093714-S": {
-   "zuerst_gesehen": "2026-12-19",
-   "titel": "Sozialarbeiter*in / Sozialpädagog*in – Allgemeiner Sozialdienst"
+  "ba:10001-1000019991-S": {
+   "zuerst_gesehen": "2026-09-24",
+   "titel": "HR Generalist (m/w/d)"
   },
   "ba:14001-9405-1807063-0-S": {
    "zuerst_gesehen": "2026-12-09",
    "titel": "Verpackungsentwickler / Packaging Manager (m/w/d)"
   },
-  "ba:10001-1000019991-S": {
-   "zuerst_gesehen": "2026-09-24",
-   "titel": "HR Generalist (m/w/d)"
-  },
   "ba:18302-456-1804421-0-S": {
    "zuerst_gesehen": "2026-11-19",
    "titel": "Oberarzt (m/w/d) Herzkatheterlabor - Klinik für Kardiologie, Rhythmologie, Angiologie und Intensivme"
+  },
+  "ba:10000-1209093714-S": {
+   "zuerst_gesehen": "2026-12-19",
+   "titel": "Sozialarbeiter*in / Sozialpädagog*in – Allgemeiner Sozialdienst"
   },
   "ba:10001-1004146274-S": {
    "zuerst_gesehen": "2026-12-11",
@@ -201,10 +201,6 @@
    "zuerst_gesehen": "2026-11-03",
    "titel": "Pflegefachperson (m/w/d) Notaufnahmezentrum"
   },
-  "ba:10000-1209068427-S": {
-   "zuerst_gesehen": "2026-12-19",
-   "titel": "Leiter*in – Kundenservice / IT-Servicemanagement"
-  },
   "ba:10001-1004068843-S": {
    "zuerst_gesehen": "2026-11-25",
    "titel": "Ärztlicher Weiterbildungsassistent (m/w/d) für Laboratoriumsmedizin"
@@ -216,6 +212,10 @@
   "ba:10000-1197410857-S": {
    "zuerst_gesehen": "2026-09-24",
    "titel": "Pflegefachkraft und Intensivpflegefachkraft im Flexpool"
+  },
+  "ba:10000-1209068427-S": {
+   "zuerst_gesehen": "2026-12-19",
+   "titel": "Leiter*in – Kundenservice / IT-Servicemanagement"
   },
   "ba:10000-1179621541-S": {
    "zuerst_gesehen": "2026-09-24",
@@ -233,10 +233,6 @@
    "zuerst_gesehen": "2026-09-24",
    "titel": "Straßenbauer (m/w/d)"
   },
-  "ba:10001-1004134468-S": {
-   "zuerst_gesehen": "2026-12-09",
-   "titel": "Personalreferent HR Administration (m/w/d)"
-  },
   "ba:10000-1207826642-S": {
    "zuerst_gesehen": "2026-09-24",
    "titel": "SERVICE TECHNIKER (M/W/D)"
@@ -245,13 +241,17 @@
    "zuerst_gesehen": "2026-09-24",
    "titel": "Manager Serviceprozesse & Systeme (m/w/d)"
   },
-  "ba:10001-1003953125-S": {
-   "zuerst_gesehen": "2026-11-03",
-   "titel": "Personalreferent (m/w/d)"
+  "ba:10001-1004134468-S": {
+   "zuerst_gesehen": "2026-12-09",
+   "titel": "Personalreferent HR Administration (m/w/d)"
   },
   "ba:10000-1203188717-S": {
    "zuerst_gesehen": "2026-09-24",
    "titel": "Baumaschinenführer / Maschinist (m/w/d) für Großgeräte"
+  },
+  "ba:10001-1003953125-S": {
+   "zuerst_gesehen": "2026-11-03",
+   "titel": "Personalreferent (m/w/d)"
   },
   "ba:18302-50-1654250-0-S": {
    "zuerst_gesehen": "2026-09-24",
@@ -297,13 +297,13 @@
    "zuerst_gesehen": "2026-09-24",
    "titel": "Anästhesietechnische Assistenten (w/m/d) bzw. Anästhesiepfleger (w/m/d)"
   },
-  "ba:10001-1004111386-S": {
-   "zuerst_gesehen": "2026-12-05",
-   "titel": "Director Key Account Management & Marketing (m/w/d)"
-  },
   "ba:19454-16824513-S": {
    "zuerst_gesehen": "2026-10-23",
    "titel": "Personalreferent / HR Officer (m/w/d)"
+  },
+  "ba:10001-1004111386-S": {
+   "zuerst_gesehen": "2026-12-05",
+   "titel": "Director Key Account Management & Marketing (m/w/d)"
   },
   "ba:10000-1206081894-S": {
    "zuerst_gesehen": "2026-09-24",
@@ -441,6 +441,10 @@
    "zuerst_gesehen": "2026-12-03",
    "titel": "HR Business Partner (m/w/d)"
   },
+  "ba:13509-00002111844002-S": {
+   "zuerst_gesehen": "2026-12-30",
+   "titel": "HR Business Partner (m/w/d)"
+  },
   "ba:12288-5021606824-S": {
    "zuerst_gesehen": "2026-12-16",
    "titel": "HR Business Partner (m/w/d) / Personalreferent (m/w/d)"
@@ -520,6 +524,10 @@
   "ba:10000-1208060346-S": {
    "zuerst_gesehen": "2026-09-29",
    "titel": "Personalreferent (m/w/d) Schwerpunkt Recruiting"
+  },
+  "ba:12288-5035752797-S": {
+   "zuerst_gesehen": "2026-12-30",
+   "titel": "(Junior) Personalreferent/HR Generalist (w|m|d)"
   },
   "ba:14332-00002f2be24001-S": {
    "zuerst_gesehen": "2026-09-24",
@@ -621,6 +629,10 @@
    "zuerst_gesehen": "2026-10-03",
    "titel": "Senior Marketing Manager DACH (m/w/d) -"
   },
+  "ba:19228-0000920376f001-S": {
+   "zuerst_gesehen": "2026-12-30",
+   "titel": "Senior Payroll Manager / Teamleiter (m/w/d) - Entgeltabrechnung"
+  },
   "ba:10001-1004182191-S": {
    "zuerst_gesehen": "2026-12-19",
    "titel": "Manager/Consultant IT Audit (m/w/d)"
@@ -681,13 +693,13 @@
    "zuerst_gesehen": "2026-10-21",
    "titel": "Installateur- und Heizungsbauermeister (m/w/d)"
   },
-  "ba:10001-1004176207-S": {
-   "zuerst_gesehen": "2026-12-18",
-   "titel": "Kita-Leitung (m/w/d) Hohenfriedbergstr., Köln-Weidenpesch, KölnKitas"
-  },
   "ba:10000-1203157112-S": {
    "zuerst_gesehen": "2026-09-24",
    "titel": ""
+  },
+  "ba:10001-1004176207-S": {
+   "zuerst_gesehen": "2026-12-18",
+   "titel": "Kita-Leitung (m/w/d) Hohenfriedbergstr., Köln-Weidenpesch, KölnKitas"
   },
   "ba:14328-99L8NP2F8ZLQKPMH-S": {
    "zuerst_gesehen": "2026-12-23",
@@ -725,17 +737,29 @@
    "zuerst_gesehen": "2026-11-19",
    "titel": "Erzieher / Kindheitspädagoge / Heilpädagoge (m/w/d) im neuen Kindergarten Hohenlind"
   },
+  "ba:10001-1004211116-S": {
+   "zuerst_gesehen": "2026-12-30",
+   "titel": "Sachgebietsleitung Abfallsammlung"
+  },
   "ba:10001-1004154398-S": {
    "zuerst_gesehen": "2026-12-14",
    "titel": "Erzieher / Kindheitspädagoge (m/w/d) im Kindergarten & Familienzentrum Mayersche Lochfabrik"
   },
-  "ba:10001-1004204942-S": {
-   "zuerst_gesehen": "2026-12-26",
-   "titel": "Pflegedienstleitung (m/w/d) zur Festanstellung gesucht"
+  "ba:15699-1594805-6-S": {
+   "zuerst_gesehen": "2026-12-30",
+   "titel": "Ergotherapeut*in (m/w/d)"
   },
   "ba:10001-1004050233-S": {
    "zuerst_gesehen": "2026-11-21",
    "titel": "Erzieher / Kindheitspädagoge (m/w/d) im Fröbel-Kindergarten & Familienzentrum BAHIA"
+  },
+  "ba:10001-1004010112-S": {
+   "zuerst_gesehen": "2026-11-13",
+   "titel": "Stv. Kita-Leitung (m/w/d) im Fröbel-Kindergarten und Familienzentrum Zuckerhut"
+  },
+  "ba:10001-1004204942-S": {
+   "zuerst_gesehen": "2026-12-26",
+   "titel": "Pflegedienstleitung (m/w/d) zur Festanstellung gesucht"
   },
   "ba:15699-1667948-1-S": {
    "zuerst_gesehen": "2026-12-29",
@@ -745,53 +769,49 @@
    "zuerst_gesehen": "2026-12-29",
    "titel": "Sachbearbeitung Anlagenbuchhaltung"
   },
-  "ba:10001-1004010112-S": {
-   "zuerst_gesehen": "2026-11-13",
-   "titel": "Stv. Kita-Leitung (m/w/d) im Fröbel-Kindergarten und Familienzentrum Zuckerhut"
-  },
   "ba:19033-00006800921003-S": {
    "zuerst_gesehen": "2026-11-10",
    "titel": "Leitung Signaltechnik (m/w/d)"
-  },
-  "ba:10001-1004205678-S": {
-   "zuerst_gesehen": "2026-12-28",
-   "titel": "IT-Sachbearbeitung - Kennziffer 86/26"
   },
   "ba:10001-1004050216-S": {
    "zuerst_gesehen": "2026-11-21",
    "titel": "Kita-Leitung (m/w/d) im Fröbel-Kindergarten Sternschnuppe"
   },
-  "ba:10000-1209120745-S": {
-   "zuerst_gesehen": "2026-12-22",
-   "titel": "Leitung (m|w|d) des Amtes für Recht und Ordnung"
-  },
   "ba:10001-1000435088-S": {
    "zuerst_gesehen": "2026-10-31",
    "titel": "Erzieher / Kindheitspädagoge (m/w/d) im Fröbel-Kindergarten & Familienzentrum Zuckerhut"
-  },
-  "ba:15699-1658575-1-S": {
-   "zuerst_gesehen": "2026-12-26",
-   "titel": "Stellvertretende pflegerische Stationsleitung (m/w/d)"
   },
   "ba:10001-1002787321-S": {
    "zuerst_gesehen": "2026-09-24",
    "titel": "Ergotherapeut (m/w/d) im Fröbel-Kindergarten & Familienzentrum Zuckerhut"
   },
+  "ba:15699-1658575-1-S": {
+   "zuerst_gesehen": "2026-12-26",
+   "titel": "Stellvertretende pflegerische Stationsleitung (m/w/d)"
+  },
+  "ba:10000-1209120745-S": {
+   "zuerst_gesehen": "2026-12-22",
+   "titel": "Leitung (m|w|d) des Amtes für Recht und Ordnung"
+  },
+  "ba:10001-1004205678-S": {
+   "zuerst_gesehen": "2026-12-28",
+   "titel": "IT-Sachbearbeitung - Kennziffer 86/26"
+  },
   "ba:10001-1003692693-S": {
    "zuerst_gesehen": "2026-09-24",
    "titel": "Heilpädagog*in oder Psycholog*in (m/w/d) als Leitung für Interdisziplinäre Frühförderung"
   },
-  "ba:15235-k43552.255132-S": {
-   "zuerst_gesehen": "2026-12-22",
-   "titel": "Pflegedienstleitung stationäre Altenpflege (m/w/d)"
+  "ba:10001-1003737736-S": {
+   "zuerst_gesehen": "2026-11-30",
+   "titel": "Erzieher / Kindheitspädagoge (m/w/d) im Fröbel-Kindergarten Flinke Forscher"
   },
   "ba:10001-1004172013-S": {
    "zuerst_gesehen": "2026-12-17",
    "titel": "Master Data Process Manager (m/w/d)"
   },
-  "ba:10001-1003737736-S": {
-   "zuerst_gesehen": "2026-11-30",
-   "titel": "Erzieher / Kindheitspädagoge (m/w/d) im Fröbel-Kindergarten Flinke Forscher"
+  "ba:15235-k43552.255132-S": {
+   "zuerst_gesehen": "2026-12-22",
+   "titel": "Pflegedienstleitung stationäre Altenpflege (m/w/d)"
   },
   "ba:13424-5VBJV4470QBUC3UI-S": {
    "zuerst_gesehen": "2026-12-03",
@@ -837,17 +857,13 @@
    "zuerst_gesehen": "2026-09-24",
    "titel": "Elektriker / Elektroniker (m/w/d) in Dormagen"
   },
-  "ba:10001-1004042697-S": {
-   "zuerst_gesehen": "2026-11-19",
-   "titel": "Mechatroniker (m/w/d) Entwicklungswerkstatt"
-  },
   "ba:10001-1004050426-S": {
    "zuerst_gesehen": "2026-11-21",
    "titel": "Erzieher / Kindheitspädagoge (m/w/d) im Fröbel-Kindergarten & Familienzentrum ZAK"
   },
-  "ba:15235-k43552.253363-S": {
-   "zuerst_gesehen": "2026-12-14",
-   "titel": "Einrichtungsleitung (m/w/d) stationär im Familienunternehmen"
+  "ba:10001-1004042697-S": {
+   "zuerst_gesehen": "2026-11-19",
+   "titel": "Mechatroniker (m/w/d) Entwicklungswerkstatt"
   },
   "ba:13270-P00590068-1-S": {
    "zuerst_gesehen": "2026-10-15",
@@ -857,6 +873,14 @@
    "zuerst_gesehen": "2026-11-17",
    "titel": "HR Assistenz  (m/w/d)"
   },
+  "ba:15235-k43552.253363-S": {
+   "zuerst_gesehen": "2026-12-14",
+   "titel": "Einrichtungsleitung (m/w/d) stationär im Familienunternehmen"
+  },
+  "ba:10001-1004042882-S": {
+   "zuerst_gesehen": "2026-11-19",
+   "titel": "Koordinator Objektmanagement / Facility Management (m/w/d)"
+  },
   "ba:14795-72323_126774-S": {
    "zuerst_gesehen": "2026-12-18",
    "titel": "Projektmitarbeiter /-in (m/w/d) HR-Digitalisierung und HR-Systembetreuung"
@@ -865,25 +889,13 @@
    "zuerst_gesehen": "2026-12-16",
    "titel": "Personalleitung (m/w/d)"
   },
-  "ba:15699-1665533-1-S": {
-   "zuerst_gesehen": "2026-12-18",
-   "titel": "Sozialarbeiter / Sozialarbeiterin (m/w/d)"
-  },
-  "ba:10001-1004042882-S": {
-   "zuerst_gesehen": "2026-11-19",
-   "titel": "Koordinator Objektmanagement / Facility Management (m/w/d)"
-  },
   "ba:10001-1002984333-S": {
    "zuerst_gesehen": "2026-09-24",
    "titel": "Kfz Mechatroniker / Kfz Mechaniker für Nutzfahrzeuge (m/w/d) in Dormagen"
   },
-  "ba:21008-2402893-S": {
-   "zuerst_gesehen": "2026-12-24",
-   "titel": "Professional (w/m/d) - Lernen & Entwicklung"
-  },
-  "ba:13270-2026-00009619-1-S": {
+  "ba:15699-1665533-1-S": {
    "zuerst_gesehen": "2026-12-18",
-   "titel": "Waffenmechaniker/ Waffenmechanikerin (m/w/d)"
+   "titel": "Sozialarbeiter / Sozialarbeiterin (m/w/d)"
   },
   "ba:10001-1004006381-S": {
    "zuerst_gesehen": "2026-11-12",
@@ -893,9 +905,13 @@
    "zuerst_gesehen": "2026-09-24",
    "titel": "Personalreferent (m/w/d)"
   },
-  "ba:15699-1500396-8-S": {
+  "ba:13270-2026-00009619-1-S": {
+   "zuerst_gesehen": "2026-12-18",
+   "titel": "Waffenmechaniker/ Waffenmechanikerin (m/w/d)"
+  },
+  "ba:21008-2402893-S": {
    "zuerst_gesehen": "2026-12-24",
-   "titel": "Pflegefachperson (m/w/d) für die Abteilung Allgemeine Psychiatrie"
+   "titel": "Professional (w/m/d) - Lernen & Entwicklung"
   },
   "ba:13319-901878/1_6963CS-S": {
    "zuerst_gesehen": "2026-11-18",
@@ -909,33 +925,29 @@
    "zuerst_gesehen": "2026-10-02",
    "titel": "Business Development Manager (m/w/d)"
   },
-  "ba:15699-1621129-1-S": {
-   "zuerst_gesehen": "2026-12-14",
-   "titel": "Ergotherapeut*in (m/w/d)"
-  },
-  "ba:10001-1004166734-S": {
-   "zuerst_gesehen": "2026-12-16",
-   "titel": "Pflegefachfrau*mann bzw. Gesundheits-und Krankenpfleger*in (m/w/d) als stellvertretende Stationsleit"
+  "ba:15699-1500396-8-S": {
+   "zuerst_gesehen": "2026-12-24",
+   "titel": "Pflegefachperson (m/w/d) für die Abteilung Allgemeine Psychiatrie"
   },
   "ba:10001-1002787768-S": {
    "zuerst_gesehen": "2026-11-21",
    "titel": "Erzieher / Kindheitspädagoge (m/w/d) im Fröbel-Kindergarten Lehmpöhle"
   },
+  "ba:10001-1004166734-S": {
+   "zuerst_gesehen": "2026-12-16",
+   "titel": "Pflegefachfrau*mann bzw. Gesundheits-und Krankenpfleger*in (m/w/d) als stellvertretende Stationsleit"
+  },
   "ba:10000-1192519012-S": {
    "zuerst_gesehen": "2026-09-24",
    "titel": "Management Assistent (m/w/d)"
-  },
-  "ba:10000-1188435906-S": {
-   "zuerst_gesehen": "2026-09-24",
-   "titel": "KFZ-Meister (m/w/d)"
   },
   "ba:15699-744594-9-S": {
    "zuerst_gesehen": "2026-09-24",
    "titel": "Assistenzärzte für die Weiterbildung zum Facharzt für Psychiatrie und Psychotherapie (m/w/d)"
   },
-  "ba:15643-01-i5lLMK-S": {
-   "zuerst_gesehen": "2026-12-16",
-   "titel": "Referatsleitung (m/w/d) des Service Centers  im Landesamt für Finanzen des Landes NRW"
+  "ba:10000-1188435906-S": {
+   "zuerst_gesehen": "2026-09-24",
+   "titel": "KFZ-Meister (m/w/d)"
   },
   "ba:10000-1205739159-S": {
    "zuerst_gesehen": "2026-09-24",
@@ -945,13 +957,13 @@
    "zuerst_gesehen": "2026-10-19",
    "titel": "Notfallsanitäter/in (m/w/d)"
   },
+  "ba:15643-01-i5lLMK-S": {
+   "zuerst_gesehen": "2026-12-16",
+   "titel": "Referatsleitung (m/w/d) des Service Centers  im Landesamt für Finanzen des Landes NRW"
+  },
   "ba:12633-4309f2df_JB5263446-S": {
    "zuerst_gesehen": "2026-10-06",
    "titel": "Kreditspezialist Sanierung (m/w/d)"
-  },
-  "ba:13270-2026-00009790-1-S": {
-   "zuerst_gesehen": "2026-12-04",
-   "titel": "Kraftfahrer/ Kraftfahrerin (m/w/d), Nörvenich"
   },
   "ba:13270-P00591949-1-S": {
    "zuerst_gesehen": "2026-11-02",
@@ -960,6 +972,10 @@
   "ba:10001-1001665981-S": {
    "zuerst_gesehen": "2026-10-30",
    "titel": "Staplerfahrer (m/w/d) 53773 Hennef"
+  },
+  "ba:13270-2026-00009790-1-S": {
+   "zuerst_gesehen": "2026-12-04",
+   "titel": "Kraftfahrer/ Kraftfahrerin (m/w/d), Nörvenich"
   },
   "ba:15699-1528862-3-S": {
    "zuerst_gesehen": "2026-12-10",
@@ -1013,21 +1029,13 @@
    "zuerst_gesehen": "2026-12-11",
    "titel": "Metallfacharbeiter/in (w/m/d) CNC-Lasern/Stanzen"
   },
-  "ba:10001-1004124205-S": {
-   "zuerst_gesehen": "2026-12-08",
-   "titel": "Kinderpfleger / Sozialassistent / SPA (m/w/d) im Fröbel-Kindergarten Hasensprung"
-  },
   "ba:15699-1500397-13-S": {
    "zuerst_gesehen": "2026-12-14",
    "titel": "Pflegefachperson (m/w/d) für die Abteilung Forensik"
   },
-  "ba:15699-1608869-5-S": {
-   "zuerst_gesehen": "2026-12-22",
-   "titel": "Fachärzt*in für Psychiatrie und Psychotherapie (m/w/d)"
-  },
-  "ba:10001-1004029860-S": {
-   "zuerst_gesehen": "2026-11-18",
-   "titel": "Leitung Fort- und Weiterbildung für Sozial- und Gesundheitsberufe (m/w/d)"
+  "ba:10001-1004124205-S": {
+   "zuerst_gesehen": "2026-12-08",
+   "titel": "Kinderpfleger / Sozialassistent / SPA (m/w/d) im Fröbel-Kindergarten Hasensprung"
   },
   "ba:10001-1004193643-S": {
    "zuerst_gesehen": "2026-12-22",
@@ -1041,13 +1049,13 @@
    "zuerst_gesehen": "2026-12-08",
    "titel": "Kita-Assistenz / Inklusionsbegleitung (m/w/d) im Fröbel-Kindergarten Wasserkäfer"
   },
-  "ba:10000-1209129544-S": {
-   "zuerst_gesehen": "2026-12-23",
-   "titel": "Strukturwandelmanager/in (m,w,d)"
-  },
   "ba:16129-20878-5-S": {
    "zuerst_gesehen": "2026-09-24",
    "titel": "Fachtrainer*in Verkehrssicherheit (w/m/d) / 20878"
+  },
+  "ba:10000-1209129544-S": {
+   "zuerst_gesehen": "2026-12-23",
+   "titel": "Strukturwandelmanager/in (m,w,d)"
   },
   "ba:10001-1004125161-S": {
    "zuerst_gesehen": "2026-12-08",
@@ -1269,18 +1277,6 @@
    "zuerst_gesehen": "2026-12-10",
    "titel": "Objektleiter (m/w/d) Facility Management"
   },
-  "ba:10001-1004178100-S": {
-   "zuerst_gesehen": "2026-12-18",
-   "titel": "Senior Teamcenter® Engineer (m/w/d) - 100 % remote"
-  },
-  "ba:10001-1004178107-S": {
-   "zuerst_gesehen": "2026-12-18",
-   "titel": "Senior Solution Architect Teamcenter® (m/w/d) / 100 % remote"
-  },
-  "ba:10001-1004178093-S": {
-   "zuerst_gesehen": "2026-12-18",
-   "titel": "Senior PLM Consultant (m/w/d) Schwerpunkt Teamcenter, 100 % remote"
-  },
   "ba:12633-c4891a3f_JB5314811-S": {
    "zuerst_gesehen": "2026-12-07",
    "titel": "Specialist Talent Acquisition (m/w/d)"
@@ -1325,6 +1321,10 @@
    "zuerst_gesehen": "2026-12-05",
    "titel": "Customer & Energy Operations Specialist (m/f/d)"
   },
+  "ba:15794-471892_50576-1-S": {
+   "zuerst_gesehen": "2026-11-17",
+   "titel": "Manager Quality Management Advisory / Life Sciences (m/w/d)"
+  },
   "ba:10001-1003834432-S": {
    "zuerst_gesehen": "2026-10-10",
    "titel": "Business Manager / Account Manager (all gender) – Infrastruktur/Energie"
@@ -1332,10 +1332,6 @@
   "ba:10001-1003834408-S": {
    "zuerst_gesehen": "2026-10-10",
    "titel": "Manager Sales and Development (all gender) Infrastruktur/Energie"
-  },
-  "ba:15794-471892_50576-1-S": {
-   "zuerst_gesehen": "2026-11-17",
-   "titel": "Manager Quality Management Advisory / Life Sciences (m/w/d)"
   },
   "ba:10001-1003612325-S": {
    "zuerst_gesehen": "2026-09-24",
@@ -1345,13 +1341,13 @@
    "zuerst_gesehen": "2026-09-24",
    "titel": "Manager Sales and Development (all gender) Telekommunikation – Köln"
   },
-  "ba:10000-1209062294-S": {
-   "zuerst_gesehen": "2026-12-16",
-   "titel": "Specialist Digital Operations (m/w/d/o)"
-  },
   "ba:15794-470251_49912-1-S": {
    "zuerst_gesehen": "2026-09-24",
    "titel": "Manager Corporate Real Estate & Facility Management (m/w/d)"
+  },
+  "ba:10000-1209062294-S": {
+   "zuerst_gesehen": "2026-12-16",
+   "titel": "Specialist Digital Operations (m/w/d/o)"
   },
   "ba:18989-988987137-S": {
    "zuerst_gesehen": "2026-12-08",
@@ -1369,13 +1365,13 @@
    "zuerst_gesehen": "2026-12-16",
    "titel": "Senior Recruiter*in Führungskräfte Recruiting (w/m/d) / 22820"
   },
-  "ba:15794-472067_50639-1-S": {
-   "zuerst_gesehen": "2026-12-24",
-   "titel": "IT Infrastruktur Projekt Manager (m/w/d)"
-  },
   "ba:14382-2026xx5rkw79-000-S": {
    "zuerst_gesehen": "2026-11-09",
    "titel": "Finanzbuchhaltung Köln (m/w/d)"
+  },
+  "ba:15794-472067_50639-1-S": {
+   "zuerst_gesehen": "2026-12-24",
+   "titel": "IT Infrastruktur Projekt Manager (m/w/d)"
   },
   "ba:10001-1003895467-S": {
    "zuerst_gesehen": "2026-10-23",
@@ -1432,10 +1428,6 @@
   "ba:15794-471912_50571-1-S": {
    "zuerst_gesehen": "2026-11-25",
    "titel": "Expert Managed Services, ITIL & Delivery (m/w/d)"
-  },
-  "ba:15794-471642_50441-1-S": {
-   "zuerst_gesehen": "2026-09-24",
-   "titel": "AI Experience Center Lead (m/f/d)"
   },
   "ba:10001-1003427003-S": {
    "zuerst_gesehen": "2026-09-24",
@@ -1597,10 +1589,6 @@
    "zuerst_gesehen": "2026-11-19",
    "titel": "HR Business Partner (m/w/d)"
   },
-  "ba:16545-44633509-1215-S": {
-   "zuerst_gesehen": "2026-12-16",
-   "titel": "HR Business Partner (m/w/d)"
-  },
   "ba:10001-1004022077-S": {
    "zuerst_gesehen": "2026-11-17",
    "titel": "HR Business Partner (m/w/d) (25 Std. / Woche)"
@@ -1629,13 +1617,13 @@
    "zuerst_gesehen": "2026-12-23",
    "titel": "Partner Manager (m/w/d),Köln,Hamburg,Dresden"
   },
-  "ba:10001-1002401497-S": {
-   "zuerst_gesehen": "2026-09-30",
-   "titel": "Compliance Officer & Junior Business Partner HR  (m/w/d) CLPV"
-  },
   "ba:21008-2316145-S": {
    "zuerst_gesehen": "2026-09-24",
    "titel": "Partner:in (w/m/d) Straße im Sektor Mobilität und Verkehrsinfrastruktur"
+  },
+  "ba:14343-2404957-S": {
+   "zuerst_gesehen": "2026-12-30",
+   "titel": "IT Business Partner (m/f/d)"
   },
   "ba:19005-44603485-1130-S": {
    "zuerst_gesehen": "2026-12-01",
@@ -1673,13 +1661,13 @@
    "zuerst_gesehen": "2026-12-03",
    "titel": "Physiotherapeut*in Köln Ehrenfeld (m/w/d)"
   },
-  "ba:14343-2400546-S": {
-   "zuerst_gesehen": "2026-12-21",
-   "titel": "Project Manager M&A (m/f/d)"
-  },
   "ba:10000-1207405412-S": {
    "zuerst_gesehen": "2026-10-14",
    "titel": "Servicetechniker Hydraulik (m/w/d)"
+  },
+  "ba:14343-2400546-S": {
+   "zuerst_gesehen": "2026-12-21",
+   "titel": "Project Manager M&A (m/f/d)"
   },
   "ba:13718-449171961-S": {
    "zuerst_gesehen": "2026-10-14",
@@ -1689,13 +1677,13 @@
    "zuerst_gesehen": "2026-10-14",
    "titel": "Accounting Specialist (d/m/w) - SAP"
   },
-  "ba:19729-946717551-S": {
-   "zuerst_gesehen": "2026-10-14",
-   "titel": "Engineer EMSR (m/w/d)"
-  },
   "ba:19729-946717535-S": {
    "zuerst_gesehen": "2026-10-14",
    "titel": "Engineer Automatisierung (m/w/d)"
+  },
+  "ba:19729-946717551-S": {
+   "zuerst_gesehen": "2026-10-14",
+   "titel": "Engineer EMSR (m/w/d)"
   },
   "ba:10001-1004116484-S": {
    "zuerst_gesehen": "2026-12-05",
@@ -1781,10 +1769,6 @@
    "zuerst_gesehen": "2026-11-23",
    "titel": "Personalreferent / HR Professional (m/w/d) Arbeitsrecht"
   },
-  "ba:10001-1003170905-S": {
-   "zuerst_gesehen": "2026-09-30",
-   "titel": "Personalreferent (m/w/d) [Kziff. CL76AV10]"
-  },
   "ba:10001-1001172576-S": {
    "zuerst_gesehen": "2026-09-24",
    "titel": "Personalreferent 2025-00399 (m/w/d)"
@@ -1808,10 +1792,6 @@
   "ba:12811-2385777-S": {
    "zuerst_gesehen": "2026-11-26",
    "titel": "Personalreferent / HR Specialist (m/w/d), item Solingen, Friedenstraße"
-  },
-  "ba:11119-5032903644-S": {
-   "zuerst_gesehen": "2026-12-21",
-   "titel": "Mitarbeiter (m/w/d) mit Polnischkenntnissen in der Personaldienstleistung"
   },
   "ba:12212-k26343.4500-S": {
    "zuerst_gesehen": "2026-11-24",
@@ -1845,6 +1825,10 @@
    "zuerst_gesehen": "2026-10-22",
    "titel": "Personalreferentin/-referent m-w-d"
   },
+  "ba:11119-5032903644-S": {
+   "zuerst_gesehen": "2026-12-21",
+   "titel": "Mitarbeiter (m/w/d) mit Polnischkenntnissen in der Personaldienstleistung"
+  },
   "ba:12206-13944660-S": {
    "zuerst_gesehen": "2026-12-05",
    "titel": "Payroll-Profi Gebäudereinigung & Tarifabrechnung (m/w/d)"
@@ -1869,13 +1853,13 @@
    "zuerst_gesehen": "2026-12-05",
    "titel": "Compensation & Rewards Specialist (m/w/d)"
   },
-  "ba:12206-13943904-S": {
-   "zuerst_gesehen": "2026-12-04",
-   "titel": "HR Specialist (m/w/d)  Recruiting & Personalmanagement in Teilzeit 20-30 Std."
-  },
   "ba:10001-1002086586-S": {
    "zuerst_gesehen": "2026-09-24",
    "titel": "ReferentIn der Geschäftsleitung m-w-d"
+  },
+  "ba:12206-13943904-S": {
+   "zuerst_gesehen": "2026-12-04",
+   "titel": "HR Specialist (m/w/d)  Recruiting & Personalmanagement in Teilzeit 20-30 Std."
   },
   "ba:10001-1003481598-S": {
    "zuerst_gesehen": "2026-10-16",
@@ -2073,13 +2057,13 @@
    "zuerst_gesehen": "2026-09-24",
    "titel": "Manager (m/w/div) Inhouse Consulting"
   },
-  "ba:17311-44582060-1118-S": {
-   "zuerst_gesehen": "2026-11-19",
-   "titel": "SAP S/4HANA Program Manager (w/m/d)"
-  },
   "ba:15548-1433755-1-S": {
    "zuerst_gesehen": "2026-12-18",
    "titel": "Manager SAP SuccessFactors & HCM (w/m/d)"
+  },
+  "ba:17311-44582060-1118-S": {
+   "zuerst_gesehen": "2026-11-19",
+   "titel": "SAP S/4HANA Program Manager (w/m/d)"
   },
   "ba:10001-1001543859-S": {
    "zuerst_gesehen": "2026-09-24",
@@ -2089,13 +2073,13 @@
    "zuerst_gesehen": "2026-11-16",
    "titel": "Senior Specialist SAP Authorization Manager (m/w/d)"
   },
-  "ba:10001-1004145428-S": {
-   "zuerst_gesehen": "2026-12-11",
-   "titel": "Teamleitung Kundenservice Spedition / Customer Care Manager (m/w/d)"
-  },
   "ba:10001-1004053948-S": {
    "zuerst_gesehen": "2026-11-23",
    "titel": "(Senior) Labour Relations Manager | Germany & Austria (m/w/d)"
+  },
+  "ba:10001-1004145428-S": {
+   "zuerst_gesehen": "2026-12-11",
+   "titel": "Teamleitung Kundenservice Spedition / Customer Care Manager (m/w/d)"
   },
   "ba:15548-1609073-1-S": {
    "zuerst_gesehen": "2026-09-24",
@@ -2105,25 +2089,25 @@
    "zuerst_gesehen": "2026-12-14",
    "titel": "Personaldisponent (m/w/d)"
   },
-  "ba:12206-13945160-S": {
-   "zuerst_gesehen": "2026-12-05",
-   "titel": "Talent Acquisition Specialist (gn)"
-  },
   "ba:10001-1003803341-S": {
    "zuerst_gesehen": "2026-10-06",
    "titel": "Marketing Manager/in - Demand Generation (m/w/d) in Vollzeit (40 Stunden pro Woche)"
+  },
+  "ba:12206-13945160-S": {
+   "zuerst_gesehen": "2026-12-05",
+   "titel": "Talent Acquisition Specialist (gn)"
   },
   "ba:19149-k11134.1671-S": {
    "zuerst_gesehen": "2026-10-12",
    "titel": "Personalberater / Consultant / Personaldisponent (m/w/d) am Flughafen Köln"
   },
-  "ba:10000-1208962793-S": {
-   "zuerst_gesehen": "2026-12-08",
-   "titel": ""
-  },
   "ba:13509-00002111637001-S": {
    "zuerst_gesehen": "2026-10-21",
    "titel": "IT Solution Consultant - HR Tools Bundeswehr (m/w/d)"
+  },
+  "ba:10000-1208962793-S": {
+   "zuerst_gesehen": "2026-12-08",
+   "titel": ""
   },
   "ba:21008-2399752-S": {
    "zuerst_gesehen": "2026-12-18",
@@ -2221,10 +2205,6 @@
    "zuerst_gesehen": "2026-11-09",
    "titel": "Fachärztin / Facharzt in der Chirurgie als Sanitätsoffizierin /-offizier (m/w/d)"
   },
-  "ba:10001-1004141406-S": {
-   "zuerst_gesehen": "2026-12-10",
-   "titel": "Kalkulator (m/w/d)"
-  },
   "ba:10001-1004074094-S": {
    "zuerst_gesehen": "2026-11-26",
    "titel": "Vertriebsdirektor (m/w/d) Bausparen und Finanzierung im Exklusivvertrieb"
@@ -2233,9 +2213,17 @@
    "zuerst_gesehen": "2026-11-06",
    "titel": "Erzieher (m/w/d) oder SPA (m/w/d), GTS Vizelinstraße, Hamburg- Lokstedt"
   },
+  "ba:10001-1004141406-S": {
+   "zuerst_gesehen": "2026-12-10",
+   "titel": "Kalkulator (m/w/d)"
+  },
   "ba:10000-1195466894-S": {
    "zuerst_gesehen": "2026-09-24",
    "titel": "Servicetechniker im Außendienst (m/w/d)"
+  },
+  "ba:10001-1004212347-S": {
+   "zuerst_gesehen": "2026-12-30",
+   "titel": "Kitaleitung"
   },
   "ba:13270-P00599922-1-S": {
    "zuerst_gesehen": "2026-12-04",
@@ -2321,10 +2309,6 @@
    "zuerst_gesehen": "2026-12-11",
    "titel": "Logopäde (m/w/d), Hamburg-Allermöhe"
   },
-  "ba:20294-109980X359122-S": {
-   "zuerst_gesehen": "2026-12-19",
-   "titel": "Köch_in oder HWL (m/w/d), Bereich Kita"
-  },
   "ba:20294-109452X356990-S": {
    "zuerst_gesehen": "2026-11-26",
    "titel": "Logopäden (m/w/d), Therap. Pool Wandsbek und IFF, Hamburg-Bezirk Wandsbek und Allermöhe"
@@ -2337,17 +2321,21 @@
    "zuerst_gesehen": "2026-11-18",
    "titel": "Einrichtungsleitung (m/w/d) für stationäre Einrichtung"
   },
+  "ba:20294-109980X359122-S": {
+   "zuerst_gesehen": "2026-12-19",
+   "titel": "Köch_in oder HWL (m/w/d), Bereich Kita"
+  },
   "ba:20294-108629X353307-S": {
    "zuerst_gesehen": "2026-10-16",
    "titel": "Sozialpädagoge (m/w/d), Bereich ambulante Hilfen"
   },
-  "ba:19692-nmu8wp75yh-S": {
-   "zuerst_gesehen": "2026-12-18",
-   "titel": "Stellvertretende Schulleitung (m/w/d) für die Pflegeausbildung"
-  },
   "ba:20294-108432X356581-S": {
    "zuerst_gesehen": "2026-11-23",
    "titel": "Koch, hauswirtschaftlicher Mitarbeiter (m/w/d) mit Kochkenntnissen, Kita Koboldwiesen"
+  },
+  "ba:19692-nmu8wp75yh-S": {
+   "zuerst_gesehen": "2026-12-18",
+   "titel": "Stellvertretende Schulleitung (m/w/d) für die Pflegeausbildung"
   },
   "ba:20294-109436X356911-S": {
    "zuerst_gesehen": "2026-11-26",
@@ -2381,10 +2369,6 @@
    "zuerst_gesehen": "2026-11-30",
    "titel": "Verkäufer (m/w/d) im Getränkemarkt"
   },
-  "ba:10001-1004192104-S": {
-   "zuerst_gesehen": "2026-12-22",
-   "titel": "Schulsekretäre (m/w/d)"
-  },
   "ba:20294-108352X351052-S": {
    "zuerst_gesehen": "2026-09-29",
    "titel": "Heilerzieher/Heilerziehungspfleger (m/w/d), Kita Leuchtkäfer"
@@ -2392,6 +2376,10 @@
   "ba:10001-1003801008-S": {
    "zuerst_gesehen": "2026-10-06",
    "titel": "HR-Generalist (m/w/d)"
+  },
+  "ba:10001-1004192104-S": {
+   "zuerst_gesehen": "2026-12-22",
+   "titel": "Schulsekretäre (m/w/d)"
   },
   "ba:10001-1002436931-S": {
    "zuerst_gesehen": "2026-09-24",
@@ -2417,13 +2405,13 @@
    "zuerst_gesehen": "2026-12-17",
    "titel": "Pflegehilfskraft im Seniorenzentrum Haus Reeshoop m/w/d"
   },
-  "ba:10001-1002266800-S": {
-   "zuerst_gesehen": "2026-09-24",
-   "titel": "Aushilfe für die Bedientheke (m/w/d)"
-  },
   "ba:10001-1002436812-S": {
    "zuerst_gesehen": "2026-09-24",
    "titel": "1. Kraft Wurstverkäuferin  (m/w/d) Frischetheke Fleisch / Wurst"
+  },
+  "ba:10001-1002266800-S": {
+   "zuerst_gesehen": "2026-09-24",
+   "titel": "Aushilfe für die Bedientheke (m/w/d)"
   },
   "ba:14027-00009320332002-S": {
    "zuerst_gesehen": "2026-12-26",
@@ -2461,9 +2449,9 @@
    "zuerst_gesehen": "2026-12-03",
    "titel": "Erzieher (m/w/d) für die Buntenskampschule"
   },
-  "ba:10001-1004097077-S": {
-   "zuerst_gesehen": "2026-12-21",
-   "titel": "Pädagogischer Mitarbeiter (m/w/d) für die Silberbergschule"
+  "ba:10001-1004211714-S": {
+   "zuerst_gesehen": "2026-12-30",
+   "titel": "Full-Stack-Software-Entwicklerin / Full-Stack-Software-Entwickler (m/w/d)"
   },
   "ba:10001-1004193787-S": {
    "zuerst_gesehen": "2026-12-22",
@@ -2477,10 +2465,6 @@
    "zuerst_gesehen": "2026-12-07",
    "titel": "Wissenschaftliche Mitarbeiterin / Wissenschaftlichen Mitarbeiter (m/w/d)  in der Fachrichtung Ozeano"
   },
-  "ba:10001-1004205359-S": {
-   "zuerst_gesehen": "2026-12-27",
-   "titel": "2026-284-SBB K Projektleitung (m/w/d) für ein bzw. zwei ESF-Projekte mit der Zielgruppe Frauen"
-  },
   "ba:10001-1004183148-S": {
    "zuerst_gesehen": "2026-12-19",
    "titel": "Professur für Arbeits-, Organisations- und Wirtschaftspsychologie"
@@ -2489,21 +2473,25 @@
    "zuerst_gesehen": "2026-12-18",
    "titel": "Sachbearbeitung (m/w/d) in der Abteilung Finanzen im Dezernat Finanzen und Steuern"
   },
+  "ba:10001-1004152509-S": {
+   "zuerst_gesehen": "2026-12-14",
+   "titel": "Professur für Bürgerliches Recht, Handels-, Wirtschafts- und Arbeitsrecht"
+  },
   "ba:10001-1004187023-S": {
    "zuerst_gesehen": "2026-12-21",
    "titel": "Professur für Politikwissenschaft, insbesondere Transnationale Politik"
   },
-  "ba:10001-1004152509-S": {
-   "zuerst_gesehen": "2026-12-14",
-   "titel": "Professur für Bürgerliches Recht, Handels-, Wirtschafts- und Arbeitsrecht"
+  "ba:10001-1004205359-S": {
+   "zuerst_gesehen": "2026-12-27",
+   "titel": "2026-284-SBB K Projektleitung (m/w/d) für ein bzw. zwei ESF-Projekte mit der Zielgruppe Frauen"
   },
   "ba:10001-1004183186-S": {
    "zuerst_gesehen": "2026-12-19",
    "titel": "Professur für Entwicklungspsychologie und Pädagogische Psychologie"
   },
-  "ba:10000-1209167308-S": {
-   "zuerst_gesehen": "2026-12-29",
-   "titel": "Kindergartenleitung (m/w/d) in Delingsdorf gesucht"
+  "ba:10001-1004125327-S": {
+   "zuerst_gesehen": "2026-12-08",
+   "titel": "Fachkraft für Arbeitssicherheit (m/w/d)"
   },
   "ba:10001-1004152469-S": {
    "zuerst_gesehen": "2026-12-14",
@@ -2517,9 +2505,9 @@
    "zuerst_gesehen": "2026-12-14",
    "titel": "Professur für Elektrische Maschinen und Antriebssysteme"
   },
-  "ba:10001-1004125327-S": {
-   "zuerst_gesehen": "2026-12-08",
-   "titel": "Fachkraft für Arbeitssicherheit (m/w/d)"
+  "ba:10000-1209167308-S": {
+   "zuerst_gesehen": "2026-12-29",
+   "titel": "Kindergartenleitung (m/w/d) in Delingsdorf gesucht"
   },
   "ba:10001-1004133517-S": {
    "zuerst_gesehen": "2026-12-09",
@@ -2653,21 +2641,21 @@
    "zuerst_gesehen": "2026-12-21",
    "titel": "Talent Acquisition Specialist (m/w/d) Zukunftstechnologien"
   },
-  "ba:10001-1004202602-S": {
-   "zuerst_gesehen": "2026-12-24",
-   "titel": "Pädagogische Einrichtungsleitung (m/w/d) – Intensivpädagogik & Jugendpsychiatrie"
-  },
   "ba:18902-2357515-S": {
    "zuerst_gesehen": "2026-10-16",
    "titel": "Account Management"
   },
-  "ba:18902-2404932-S": {
-   "zuerst_gesehen": "2026-12-29",
-   "titel": "Projektmanagement / Projektleitung Software-Einführung"
+  "ba:10001-1004202602-S": {
+   "zuerst_gesehen": "2026-12-24",
+   "titel": "Pädagogische Einrichtungsleitung (m/w/d) – Intensivpädagogik & Jugendpsychiatrie"
   },
   "ba:15794-470474_49974-1-S": {
    "zuerst_gesehen": "2026-12-19",
    "titel": "Senior Consultant IT Financial Management (m/w/d)"
+  },
+  "ba:18902-2404932-S": {
+   "zuerst_gesehen": "2026-12-29",
+   "titel": "Projektmanagement / Projektleitung Software-Einführung"
   },
   "ba:10001-1001350122-S": {
    "zuerst_gesehen": "2026-12-19",
@@ -2701,6 +2689,10 @@
    "zuerst_gesehen": "2026-12-10",
    "titel": "Site Operations Specialist (m/w/d) (81318)"
   },
+  "ba:15794-470694_50045-1-S": {
+   "zuerst_gesehen": "2026-12-19",
+   "titel": "(Senior) Manager - Tax Reporting & Processes (m/w/d)"
+  },
   "ba:18902-2404927-S": {
    "zuerst_gesehen": "2026-12-29",
    "titel": "Customer Advisor m/w/d Helpdesk & Support"
@@ -2708,18 +2700,6 @@
   "ba:18902-2404929-S": {
    "zuerst_gesehen": "2026-12-29",
    "titel": "Junior Sales Manager (m/w/d)"
-  },
-  "ba:15794-470694_50045-1-S": {
-   "zuerst_gesehen": "2026-12-19",
-   "titel": "(Senior) Manager - Tax Reporting & Processes (m/w/d)"
-  },
-  "ba:18902-2404930-S": {
-   "zuerst_gesehen": "2026-12-29",
-   "titel": "Sales Manager Public Sector (m/w/d)"
-  },
-  "ba:18902-2404928-S": {
-   "zuerst_gesehen": "2026-12-29",
-   "titel": "Technical Product Owner OKR Software"
   },
   "ba:10001-1003865636-S": {
    "zuerst_gesehen": "2026-10-16",
@@ -2729,9 +2709,21 @@
    "zuerst_gesehen": "2026-12-19",
    "titel": "R-20015881 Investment Controller (m/f/d) - Manufacturing"
   },
+  "ba:18902-2404930-S": {
+   "zuerst_gesehen": "2026-12-29",
+   "titel": "Sales Manager Public Sector (m/w/d)"
+  },
+  "ba:18902-2404928-S": {
+   "zuerst_gesehen": "2026-12-29",
+   "titel": "Technical Product Owner OKR Software"
+  },
   "ba:14682-363770_22671-1-S": {
    "zuerst_gesehen": "2026-12-24",
    "titel": "VAS Packaging Specialist - 12 Monate befristet (m/w/d)"
+  },
+  "ba:10001-1004210476-S": {
+   "zuerst_gesehen": "2026-12-30",
+   "titel": "„Bauleiter – Verkehrssicherung (m/w/d)“ / Raum Hamburg"
   },
   "ba:10001-1003612358-S": {
    "zuerst_gesehen": "2026-12-19",
@@ -2741,25 +2733,29 @@
    "zuerst_gesehen": "2026-12-19",
    "titel": "Manager Sales and Development (all gender) Telekommunikation – Hamburg"
   },
-  "ba:14682-363684_22277-1-S": {
-   "zuerst_gesehen": "2026-12-24",
-   "titel": "Projektingenieur Verfahrenstechnik (w/m/d) - 1 Jahr befristet"
+  "ba:10001-1004212497-S": {
+   "zuerst_gesehen": "2026-12-30",
+   "titel": "Business AI Platform Architect (f/m/d) - Agentic AI"
   },
   "ba:13087-44524110-1021-S": {
    "zuerst_gesehen": "2026-12-19",
    "titel": "Sachbearbeiter Seefracht Import FCL Pricing (m/w/d) Hamburg"
   },
+  "ba:14682-363684_22277-1-S": {
+   "zuerst_gesehen": "2026-12-24",
+   "titel": "Projektingenieur Verfahrenstechnik (w/m/d) - 1 Jahr befristet"
+  },
   "ba:10001-1004205074-S": {
    "zuerst_gesehen": "2026-12-27",
    "titel": "Associate Business Process Consultant (f/m/d) Supply Chain Planning"
   },
-  "ba:10001-1004205030-S": {
-   "zuerst_gesehen": "2026-12-27",
-   "titel": "Associate Business Process Consultant (f/m/d) Digital Manufacturing"
-  },
   "ba:10001-1003689867-S": {
    "zuerst_gesehen": "2026-12-19",
    "titel": "Manufacturing Engineer (all gender)"
+  },
+  "ba:10001-1004205030-S": {
+   "zuerst_gesehen": "2026-12-27",
+   "titel": "Associate Business Process Consultant (f/m/d) Digital Manufacturing"
   },
   "ba:15794-468392_48481-1-S": {
    "zuerst_gesehen": "2026-12-19",
@@ -2801,13 +2797,13 @@
    "zuerst_gesehen": "2026-12-19",
    "titel": "Techniker Instandhaltung Halbleiterindustrie (m/f/d) (Nassätzen)"
   },
-  "ba:10001-1004112112-S": {
-   "zuerst_gesehen": "2026-12-19",
-   "titel": "Mitarbeiter IT Service Desk (all gender) Inhouse"
-  },
   "ba:10001-1003378107-S": {
    "zuerst_gesehen": "2026-12-19",
    "titel": "Techniker (m/w/d)"
+  },
+  "ba:10001-1004112112-S": {
+   "zuerst_gesehen": "2026-12-19",
+   "titel": "Mitarbeiter IT Service Desk (all gender) Inhouse"
   },
   "ba:10001-1003503040-S": {
    "zuerst_gesehen": "2026-12-19",
@@ -2816,10 +2812,6 @@
   "ba:10001-1003844010-S": {
    "zuerst_gesehen": "2026-12-19",
    "titel": "Process Engineer Etching (m/w/d)"
-  },
-  "ba:10001-1003943723-S": {
-   "zuerst_gesehen": "2026-12-19",
-   "titel": "„Bauleiter – Verkehrssicherung (m/w/d)“ / Raum Hamburg"
   },
   "ba:10001-1003677218-S": {
    "zuerst_gesehen": "2026-12-19",
@@ -2965,17 +2957,13 @@
    "zuerst_gesehen": "2026-12-17",
    "titel": "Personalreferent (m/w/d) – Schwerpunkt Entgelt & Personalcontrolling"
   },
-  "ba:13421-6LK75UKGQQBHJ4Q2-S": {
-   "zuerst_gesehen": "2026-11-26",
+  "ba:13421-ZX0B84AV4FSKE0YM-S": {
+   "zuerst_gesehen": "2026-12-30",
    "titel": "Personalreferent (m/w/d) gesucht"
   },
   "ba:12811-2390734-S": {
    "zuerst_gesehen": "2026-12-03",
    "titel": "Personalreferent (m/w/d), Bad Oldesloe"
-  },
-  "ba:10001-1002711448-S": {
-   "zuerst_gesehen": "2026-10-06",
-   "titel": "Personalreferent / Recruiter (m/w/d) im Engineering"
   },
   "ba:10001-1004189201-S": {
    "zuerst_gesehen": "2026-12-21",
@@ -3153,6 +3141,10 @@
    "zuerst_gesehen": "2026-12-16",
    "titel": "Leiter (m/w/d) der Einheit Talent & Development"
   },
+  "ba:13270-2026-00010561-1-S": {
+   "zuerst_gesehen": "2026-12-30",
+   "titel": "Maurerin / Maurer (m/w/d)"
+  },
   "ba:20467-2399310-S": {
    "zuerst_gesehen": "2026-12-17",
    "titel": "Mitarbeiter Personal-Systeme und -Prozesse (m/w/d) in München"
@@ -3225,25 +3217,29 @@
    "zuerst_gesehen": "2026-11-27",
    "titel": "Teamassistenz"
   },
-  "ba:12560-0IGH77WO5C6HAD4C-S": {
-   "zuerst_gesehen": "2026-12-28",
-   "titel": "Personalreferent / HR Generalist mit Bankausbildung (g/n)"
-  },
   "ba:10001-1000348687-S": {
    "zuerst_gesehen": "2026-12-14",
    "titel": "Erzieher (m/w/d) für unseren Krippenbereich im Haus für Kinder Eisnergutbogen"
   },
-  "ba:10001-1004208529-S": {
-   "zuerst_gesehen": "2026-12-29",
-   "titel": "Stellvertretende Abteilungsleitung  Abfallwirtschaft (m/w/d)"
+  "ba:12560-0IGH77WO5C6HAD4C-S": {
+   "zuerst_gesehen": "2026-12-28",
+   "titel": "Personalreferent / HR Generalist mit Bankausbildung (g/n)"
   },
   "ba:15861-44553781-115-S": {
    "zuerst_gesehen": "2026-11-06",
    "titel": "Sachgebietsleitung - Projektfinanzen (all genders)"
   },
+  "ba:10001-1004208529-S": {
+   "zuerst_gesehen": "2026-12-29",
+   "titel": "Stellvertretende Abteilungsleitung  Abfallwirtschaft (m/w/d)"
+  },
   "ba:10001-1004181783-S": {
    "zuerst_gesehen": "2026-12-19",
    "titel": "Kauffrau bzw. Kaufmann für Büromanagement (m/w/d) E6 TVöD"
+  },
+  "ba:10001-1000345555-S": {
+   "zuerst_gesehen": "2026-12-14",
+   "titel": "Kinderpfleger (m/w/d) in der Kinderkrippe Donaustaufer Straße"
   },
   "ba:10001-1004183835-S": {
    "zuerst_gesehen": "2026-12-19",
@@ -3252,10 +3248,6 @@
   "ba:10001-1004183736-S": {
    "zuerst_gesehen": "2026-12-19",
    "titel": "AS-2026-201; Mitarbeiter / Mitarbeiterin (w/m/d) für die technische Unterstützung"
-  },
-  "ba:10001-1000345555-S": {
-   "zuerst_gesehen": "2026-12-14",
-   "titel": "Kinderpfleger (m/w/d) in der Kinderkrippe Donaustaufer Straße"
   },
   "ba:12560-4XRILWD4B0DWO8S3-S": {
    "zuerst_gesehen": "2026-12-11",
@@ -3317,13 +3309,13 @@
    "zuerst_gesehen": "2026-11-11",
    "titel": "AS-2026-172 - Mitarbeiter/Mitarbeiterinnen (w/m/d) für den Objektschutz"
   },
-  "ba:10001-1004002709-S": {
-   "zuerst_gesehen": "2026-11-12",
-   "titel": "AS-2026-177 - Kraftfahrer/Kraftfahrerinnen (m/w/d)"
-  },
   "ba:10001-1003475124-S": {
    "zuerst_gesehen": "2026-12-03",
    "titel": "DIREKTANSTELLUNG Mitarbeiter Personalwesen mwd in Vollzeit/Teilzeit Landkreis Miesbach (ab 52.000€)"
+  },
+  "ba:10001-1004002709-S": {
+   "zuerst_gesehen": "2026-11-12",
+   "titel": "AS-2026-177 - Kraftfahrer/Kraftfahrerinnen (m/w/d)"
   },
   "ba:10001-1003735342-S": {
    "zuerst_gesehen": "2026-09-24",
@@ -3385,13 +3377,21 @@
    "zuerst_gesehen": "2026-12-24",
    "titel": "Staff Specialist Forward Deployed Engineering AI / ML (f/m/div) HRC1759652"
   },
+  "ba:10001-1004211213-S": {
+   "zuerst_gesehen": "2026-12-30",
+   "titel": "Project Manager Strategy & Business Transformation (m/f/d)"
+  },
+  "ba:10001-1004211569-S": {
+   "zuerst_gesehen": "2026-12-30",
+   "titel": "Financial Data Engineer for Alternative Assets (m|f|d)"
+  },
+  "ba:10001-1004210337-S": {
+   "zuerst_gesehen": "2026-12-30",
+   "titel": "DevOps Engineer - Cloud, AI & Java (m/w/d)"
+  },
   "ba:13509-00002111780001-S": {
    "zuerst_gesehen": "2026-11-04",
    "titel": "Senior IT-Architect WAN (m/w/d)"
-  },
-  "ba:15719-44633920-1215-S": {
-   "zuerst_gesehen": "2026-12-16",
-   "titel": "CRM Agentic Specialist (f/m/d)"
   },
   "ba:15548-1432020-1-S": {
    "zuerst_gesehen": "2026-10-03",
@@ -3405,9 +3405,9 @@
    "zuerst_gesehen": "2026-12-05",
    "titel": "IT Governance Manager (f/m/d)"
   },
-  "ba:10000-1209152702-S": {
-   "zuerst_gesehen": "2026-12-28",
-   "titel": "Mechanisms Design Engineer (m/f/d)"
+  "ba:10001-1004212327-S": {
+   "zuerst_gesehen": "2026-12-30",
+   "titel": "Data and Applied Science Expert (f/m/d) at CTO Research & Innovation"
   },
   "ba:10001-1001876619-S": {
    "zuerst_gesehen": "2026-09-24",
@@ -3416,6 +3416,10 @@
   "ba:10001-1002671058-S": {
    "zuerst_gesehen": "2026-10-03",
    "titel": "Private Cloud Engineer (f/m/d)"
+  },
+  "ba:10000-1209152702-S": {
+   "zuerst_gesehen": "2026-12-28",
+   "titel": "Mechanisms Design Engineer (m/f/d)"
   },
   "ba:10001-1002631292-S": {
    "zuerst_gesehen": "2026-10-03",
@@ -3441,13 +3445,13 @@
    "zuerst_gesehen": "2026-10-03",
    "titel": "Lead Systems Architect (m/f/d)"
   },
-  "ba:12874-1662902-1-S": {
-   "zuerst_gesehen": "2026-12-10",
-   "titel": "Senior Staff Engineer Electrostatic Discharge Solutions (f/m/div) HRC1922556"
-  },
   "ba:15939-BB-632797-7878-6796-S": {
    "zuerst_gesehen": "2026-10-03",
    "titel": "Lead Data & Systems Architect (m/f/d)"
+  },
+  "ba:12874-1662902-1-S": {
+   "zuerst_gesehen": "2026-12-10",
+   "titel": "Senior Staff Engineer Electrostatic Discharge Solutions (f/m/div) HRC1922556"
   },
   "ba:15939-BB-632778-7878-4288-S": {
    "zuerst_gesehen": "2026-10-03",
@@ -3492,10 +3496,6 @@
   "ba:15719-44645930-1221-S": {
    "zuerst_gesehen": "2026-12-22",
    "titel": "AI Enablement & Learning Experience Expert (f/m/d) - Limited to 24 months"
-  },
-  "ba:15719-44633671-1215-S": {
-   "zuerst_gesehen": "2026-12-16",
-   "titel": "Accounts Payable & Treasury SME (f/m/d) - Limited to 18 months"
   },
   "ba:15719-44620257-128-S": {
    "zuerst_gesehen": "2026-12-09",
@@ -3549,33 +3549,33 @@
    "zuerst_gesehen": "2026-10-07",
    "titel": "(Senior) Manager Talent Acquisition (m/w/d)"
   },
-  "ba:10001-1004117837-S": {
-   "zuerst_gesehen": "2026-12-07",
-   "titel": "Account Executive (m/w/d) - Software B2B"
-  },
   "ba:10001-1003269924-S": {
    "zuerst_gesehen": "2026-09-24",
    "titel": "Manager (w|m|d) Finance & Controlling"
+  },
+  "ba:10001-1004117837-S": {
+   "zuerst_gesehen": "2026-12-07",
+   "titel": "Account Executive (m/w/d) - Software B2B"
   },
   "ba:15794-468425_48977-1-S": {
    "zuerst_gesehen": "2026-10-02",
    "titel": "(Senior) Manager Investment Management - Financial Services (m/w/d)"
   },
-  "ba:18069-44648379-1222-S": {
-   "zuerst_gesehen": "2026-12-23",
-   "titel": "(Senior) HR Business Partner (m/w/d)"
-  },
   "ba:15924-3B7XGJQMUKGEBO9O-S": {
    "zuerst_gesehen": "2026-12-16",
    "titel": "Technischer Systemplaner HLSK (m/w/d)"
   },
-  "ba:10001-1004162571-S": {
-   "zuerst_gesehen": "2026-12-16",
-   "titel": "(Junior) People Operations Manager (m/w/d)"
+  "ba:18069-44648379-1222-S": {
+   "zuerst_gesehen": "2026-12-23",
+   "titel": "(Senior) HR Business Partner (m/w/d)"
   },
   "ba:19121-44557818-116-S": {
    "zuerst_gesehen": "2026-12-11",
    "titel": "Talent Acquisition Manager (d/m/w) / Inhouse Recruiter"
+  },
+  "ba:10001-1004162571-S": {
+   "zuerst_gesehen": "2026-12-16",
+   "titel": "(Junior) People Operations Manager (m/w/d)"
   },
   "ba:16134-k57824.44287-S": {
    "zuerst_gesehen": "2026-09-26",
@@ -3681,10 +3681,6 @@
    "zuerst_gesehen": "2026-11-17",
    "titel": "Senior Consultant - Enterprise Architecture & Emerging Technologies (m/w/d)"
   },
-  "ba:10001-1004205020-S": {
-   "zuerst_gesehen": "2026-12-27",
-   "titel": "Business Process Consultant - SAP Cloud ERP (f/m/d) – Business AI"
-  },
   "ba:15794-468791_48704-1-S": {
    "zuerst_gesehen": "2026-09-24",
    "titel": "Senior Consultant Geldwäscheprävention / Finanzsanktionen (m/w/d)"
@@ -3700,6 +3696,10 @@
   "ba:15794-468515_48332-1-S": {
    "zuerst_gesehen": "2026-09-24",
    "titel": "Consultant Insurance / Financial Services (m/w/d)"
+  },
+  "ba:10001-1004205020-S": {
+   "zuerst_gesehen": "2026-12-27",
+   "titel": "Business Process Consultant - SAP Cloud ERP (f/m/d) – Business AI"
   },
   "ba:10000-1198006982-S": {
    "zuerst_gesehen": "2026-09-24",
@@ -3821,13 +3821,13 @@
    "zuerst_gesehen": "2026-12-16",
    "titel": "Technischer Projektleiter für EO/IR-Sensorik (w/m/d)"
   },
-  "ba:19627-44613911-1214-S": {
-   "zuerst_gesehen": "2026-12-16",
-   "titel": "Systemingenieur Optronik (w/m/d)"
-  },
   "ba:10000-1208788025-S": {
    "zuerst_gesehen": "2026-11-25",
    "titel": "Director / Vice President / Senior Vice President Business Development – Europe (gn)"
+  },
+  "ba:19627-44613911-1214-S": {
+   "zuerst_gesehen": "2026-12-16",
+   "titel": "Systemingenieur Optronik (w/m/d)"
   },
   "ba:10000-1198007495-S": {
    "zuerst_gesehen": "2026-09-24",
@@ -3913,9 +3913,13 @@
    "zuerst_gesehen": "2026-12-18",
    "titel": "HR-Generalist (m/w/d) mit Schwerpunkt HR-Projekte & Digitalisierung"
   },
-  "ba:13275-VER-21454495-S": {
-   "zuerst_gesehen": "2026-12-23",
+  "ba:13275-VER-21454872-S": {
+   "zuerst_gesehen": "2026-12-30",
    "titel": "Personalsachbearbeiter (m/w/d) Münchner Westen - Vermittlung"
+  },
+  "ba:10001-1004210310-S": {
+   "zuerst_gesehen": "2026-12-30",
+   "titel": "Innendienstverkäufer (m/w/d) für das Vertriebsgebiet Bayern"
   },
   "ba:14983-980168474-S": {
    "zuerst_gesehen": "2026-11-02",
@@ -3981,10 +3985,6 @@
    "zuerst_gesehen": "2026-10-08",
    "titel": "Manager Corporate Security (m/w/d)"
   },
-  "ba:12633-458f0f06_JB5262232-S": {
-   "zuerst_gesehen": "2026-10-03",
-   "titel": "Front Office Manager (m/w/d)"
-  },
   "ba:12811-2390005-S": {
    "zuerst_gesehen": "2026-12-05",
    "titel": "Werkstudent:in Human Resources - Employer Branding & HR Controlling (all genders), München"
@@ -4017,10 +4017,6 @@
    "zuerst_gesehen": "2026-12-28",
    "titel": "Product Manager Asien - Deutsch / Englisch (m/w/d), München"
   },
-  "ba:15240-k50661.4203-S": {
-   "zuerst_gesehen": "2026-12-29",
-   "titel": "Applikationsmanager (m/w/d) SAP HCM"
-  },
   "ba:10001-1003930404-S": {
    "zuerst_gesehen": "2026-10-29",
    "titel": "Business Continuity Manager (Schwerpunkt IT-Notfallmanagement) (m/w/d)"
@@ -4028,6 +4024,10 @@
   "ba:10001-1003938580-S": {
    "zuerst_gesehen": "2026-10-30",
    "titel": "Spezialist Auslagerungsmanagement / Outsourcing Manager (m/w/d)"
+  },
+  "ba:15240-k50661.4203-S": {
+   "zuerst_gesehen": "2026-12-29",
+   "titel": "Applikationsmanager (m/w/d) SAP HCM"
   },
   "ba:10001-1004104752-S": {
    "zuerst_gesehen": "2026-12-04",
@@ -4103,13 +4103,13 @@
    "system": "nicht erreichbar",
    "startseite": "https://www.draeger.com",
    "url": "https://www.draeger.com",
-   "geprueft": "2026-12-29"
+   "geprueft": "2026-12-30"
   },
   "EDEKA Zentrale": {
    "system": "nicht erreichbar",
    "startseite": "https://verbund.edeka/karriere",
    "url": "https://verbund.edeka/karriere",
-   "geprueft": "2026-12-29"
+   "geprueft": "2026-12-30"
   },
   "Eppendorf SE": {
    "system": "eigene Seite",
@@ -4121,7 +4121,7 @@
    "system": "nicht erreichbar",
    "startseite": "https://www.fieldfisher.com",
    "url": "https://www.fieldfisher.com",
-   "geprueft": "2026-12-29"
+   "geprueft": "2026-12-30"
   },
   "Fielmann": {
    "system": "eigene Seite",
@@ -4163,7 +4163,7 @@
    "system": "nicht erreichbar",
    "startseite": "https://www.hapag-lloyd.com",
    "url": "https://www.hapag-lloyd.com",
-   "geprueft": "2026-12-29"
+   "geprueft": "2026-12-30"
   },
   "HELM AG": {
    "system": "eigene Seite",
@@ -4237,7 +4237,7 @@
    "system": "nicht erreichbar",
    "startseite": "https://www.montblanc.com",
    "url": "https://www.montblanc.com",
-   "geprueft": "2026-12-29"
+   "geprueft": "2026-12-30"
   },
   "Möhrle Happ Luther": {
    "system": "eigene Seite",
@@ -4279,7 +4279,7 @@
    "system": "nicht erreichbar",
    "startseite": "https://www.remazing.com",
    "url": "https://www.remazing.com",
-   "geprueft": "2026-12-29"
+   "geprueft": "2026-12-30"
   },
   "Shell Deutschland": {
    "system": "eigene Seite",
@@ -4291,7 +4291,7 @@
    "system": "nicht erreichbar",
    "startseite": "https://www.signal-iduna.de/karriere",
    "url": "https://www.signal-iduna.de/karriere",
-   "geprueft": "2026-12-29"
+   "geprueft": "2026-12-30"
   },
   "SPIEGEL-Gruppe": {
    "system": "eigene Seite",
@@ -4303,7 +4303,7 @@
    "system": "nicht erreichbar",
    "startseite": "https://www.still.de",
    "url": "https://www.still.de",
-   "geprueft": "2026-12-29"
+   "geprueft": "2026-12-30"
   },
   "Tchibo": {
    "system": "eigene Seite",
@@ -4321,13 +4321,13 @@
    "system": "nicht erreichbar",
    "startseite": "https://www.unilever.de",
    "url": "https://www.unilever.de",
-   "geprueft": "2026-12-29"
+   "geprueft": "2026-12-30"
   },
   "ZEIT Verlagsgruppe": {
    "system": "nicht erreichbar",
    "startseite": "https://www.zeit.de",
    "url": "https://www.zeit.de",
-   "geprueft": "2026-12-29"
+   "geprueft": "2026-12-30"
   },
   "AXA Konzern": {
    "system": "eigene Seite",
@@ -4351,7 +4351,7 @@
    "system": "nicht erreichbar",
    "startseite": "https://karriere.bayer.de",
    "url": "https://karriere.bayer.de",
-   "geprueft": "2026-12-29"
+   "geprueft": "2026-12-30"
   },
   "Carglass Deutschland": {
    "system": "workday",
@@ -4366,13 +4366,13 @@
    "system": "nicht erreichbar",
    "startseite": "https://www.chefkoch.de",
    "url": "https://www.chefkoch.de",
-   "geprueft": "2026-12-29"
+   "geprueft": "2026-12-30"
   },
   "Covestro": {
    "system": "nicht erreichbar",
    "startseite": "https://www.covestro.com/de/careers",
    "url": "https://www.covestro.com/de/careers",
-   "geprueft": "2026-12-29"
+   "geprueft": "2026-12-30"
   },
   "Currenta": {
    "system": "eigene Seite",
@@ -4384,7 +4384,7 @@
    "system": "nicht erreichbar",
    "startseite": "https://www.be-lufthansa.com",
    "url": "https://www.be-lufthansa.com",
-   "geprueft": "2026-12-29"
+   "geprueft": "2026-12-30"
   },
   "Deutsche Telekom": {
    "system": "eigene Seite",
@@ -4402,7 +4402,7 @@
    "system": "nicht erreichbar",
    "startseite": "https://www.devk.de/karriere",
    "url": "https://www.devk.de/karriere",
-   "geprueft": "2026-12-29"
+   "geprueft": "2026-12-30"
   },
   "DHL Group": {
    "system": "eigene Seite",
@@ -4444,7 +4444,7 @@
    "system": "nicht erreichbar",
    "startseite": "https://www.hdi.group/karriere",
    "url": "https://www.hdi.group/karriere",
-   "geprueft": "2026-12-29"
+   "geprueft": "2026-12-30"
   },
   "HRS Group": {
    "system": "ashby",
@@ -4472,10 +4472,10 @@
    "geprueft": "2026-12-24"
   },
   "OBI Group": {
-   "system": "nicht erreichbar",
-   "startseite": "https://www.obi.de/karriere",
+   "system": "eigene Seite",
+   "startseite": "https://jobs.obi.de/",
    "url": "https://www.obi.de/karriere",
-   "geprueft": "2026-12-29"
+   "geprueft": "2026-12-30"
   },
   "Pelka und Sozien": {
    "system": "eigene Seite",
@@ -4493,7 +4493,7 @@
    "system": "nicht erreichbar",
    "startseite": "https://www.rewe-group.com/de/karriere",
    "url": "https://www.rewe-group.com/de/karriere",
-   "geprueft": "2026-12-29"
+   "geprueft": "2026-12-30"
   },
   "RTL Deutschland": {
    "system": "eigene Seite",
@@ -4530,7 +4530,7 @@
    "system": "nicht erreichbar",
    "startseite": "https://www.tuv.com/karriere",
    "url": "https://www.tuv.com/karriere",
-   "geprueft": "2026-12-29"
+   "geprueft": "2026-12-30"
   },
   "Zurich Gruppe Deutschland": {
    "system": "eigene Seite",
@@ -4572,7 +4572,7 @@
    "system": "nicht erreichbar",
    "startseite": "https://www.bmwgroup.jobs",
    "url": "https://www.bmwgroup.jobs",
-   "geprueft": "2026-12-29"
+   "geprueft": "2026-12-30"
   },
   "Brainlab": {
    "system": "eigene Seite",
@@ -4609,7 +4609,7 @@
    "system": "nicht erreichbar",
    "startseite": "https://www.ergo.com",
    "url": "https://www.ergo.com",
-   "geprueft": "2026-12-29"
+   "geprueft": "2026-12-30"
   },
   "Flix SE": {
    "system": "eigene Seite",
@@ -4639,7 +4639,7 @@
    "system": "nicht erreichbar",
    "startseite": "https://www.burda.com",
    "url": "https://www.burda.com",
-   "geprueft": "2026-12-29"
+   "geprueft": "2026-12-30"
   },
   "HypoVereinsbank (UniCredit)": {
    "system": "eigene Seite",
@@ -4691,13 +4691,13 @@
    "system": "nicht erreichbar",
    "startseite": "https://www.man.eu",
    "url": "https://www.man.eu",
-   "geprueft": "2026-12-29"
+   "geprueft": "2026-12-30"
   },
   "McDonald's Deutschland": {
    "system": "nicht erreichbar",
    "startseite": "https://karriere.mcdonalds.de",
    "url": "https://karriere.mcdonalds.de",
-   "geprueft": "2026-12-29"
+   "geprueft": "2026-12-30"
   },
   "MediaMarktSaturn": {
    "system": "eigene Seite",
@@ -4739,7 +4739,7 @@
    "system": "nicht erreichbar",
    "startseite": "https://www.personio.com",
    "url": "https://www.personio.com",
-   "geprueft": "2026-12-29"
+   "geprueft": "2026-12-30"
   },
   "ProSiebenSat.1": {
    "system": "eigene Seite",
@@ -4770,7 +4770,7 @@
    "system": "nicht erreichbar",
    "startseite": "https://www.siemens.com/karriere",
    "url": "https://www.siemens.com/karriere",
-   "geprueft": "2026-12-29"
+   "geprueft": "2026-12-30"
   },
   "Sixt SE": {
    "system": "eigene Seite",
@@ -4788,7 +4788,7 @@
    "system": "eigene Seite",
    "startseite": "https://www.sueddeutscher-verlag.de/",
    "url": "https://www.sueddeutscher-verlag.de",
-   "geprueft": "2026-12-23"
+   "geprueft": "2026-12-30"
   },
   "tado": {
    "system": "personio",
@@ -4801,7 +4801,7 @@
    "system": "nicht erreichbar",
    "startseite": "https://www.tuvsud.com",
    "url": "https://www.tuvsud.com",
-   "geprueft": "2026-12-29"
+   "geprueft": "2026-12-30"
   },
   "Wacker Chemie": {
    "system": "eigene Seite",
@@ -4819,7 +4819,7 @@
    "system": "nicht erreichbar",
    "startseite": "https://www.adesso.de/karriere",
    "url": "https://www.adesso.de/karriere",
-   "geprueft": "2026-12-29"
+   "geprueft": "2026-12-30"
   },
   "AGRAVIS Raiffeisen AG": {
    "system": "eigene Seite",
@@ -4843,7 +4843,7 @@
    "system": "nicht erreichbar",
    "startseite": "https://www.armacell.com",
    "url": "https://www.armacell.com",
-   "geprueft": "2026-12-29"
+   "geprueft": "2026-12-30"
   },
   "Aschendorff Medien": {
    "system": "eigene Seite",
@@ -4873,7 +4873,7 @@
    "system": "nicht erreichbar",
    "startseite": "https://www.coppenrath-wiese.de/karriere",
    "url": "https://www.coppenrath-wiese.de/karriere",
-   "geprueft": "2026-12-29"
+   "geprueft": "2026-12-30"
   },
   "Coppenrath Verlag": {
    "system": "eigene Seite",
@@ -4885,7 +4885,7 @@
    "system": "nicht erreichbar",
    "startseite": "https://www.d-velop.de/karriere",
    "url": "https://www.d-velop.de/karriere",
-   "geprueft": "2026-12-29"
+   "geprueft": "2026-12-30"
   },
   "DZ HYP": {
    "system": "eigene Seite",
@@ -4942,7 +4942,7 @@
    "seite": "hellmannexternaljobs",
    "startseite": "https://careers.hellmann.com/de/germany",
    "url": "https://www.hellmann.com/de/karriere",
-   "geprueft": "2026-12-23"
+   "geprueft": "2026-12-30"
   },
   "Hengst SE": {
    "system": "eigene Seite",
@@ -4997,7 +4997,7 @@
    "system": "nicht erreichbar",
    "startseite": "https://www.vb-mn.de",
    "url": "https://www.vb-mn.de",
-   "geprueft": "2026-12-29"
+   "geprueft": "2026-12-30"
   },
   "Web Computing GmbH": {
    "system": "eigene Seite",
@@ -5009,13 +5009,13 @@
    "system": "nicht erreichbar",
    "startseite": "https://www.westfalen.com/karriere",
    "url": "https://www.westfalen.com/karriere",
-   "geprueft": "2026-12-29"
+   "geprueft": "2026-12-30"
   },
   "Westfleisch": {
    "system": "nicht erreichbar",
    "startseite": "https://www.westfleisch.de/karriere",
    "url": "https://www.westfleisch.de/karriere",
-   "geprueft": "2026-12-29"
+   "geprueft": "2026-12-30"
   },
   "Windhoff": {
    "system": "eigene Seite",
@@ -5027,7 +5027,7 @@
    "system": "nicht erreichbar",
    "startseite": "https://www.wuh-group.com/karriere",
    "url": "https://www.wuh-group.com/karriere",
-   "geprueft": "2026-12-29"
+   "geprueft": "2026-12-30"
   },
   "Winkhaus": {
    "system": "eigene Seite",
